@@ -60,6 +60,29 @@ blink {
     animation: blink 1s step-start infinite;
 }
 
+#content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-direction: row;
+}
+
+#content-left,
+#content-right {
+    width: 30%;
+    text-align: center;
+}
+
+.project-name {
+    font-size: 25px;
+    color: #0000ff;
+}
+
+#ctf {
+    color: #ff0000;
+    font-size: 25px;
+}
+
 @keyframes blink {
     0% {
         visibility: visible;
