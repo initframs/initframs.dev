@@ -83,6 +83,18 @@ blink {
     font-size: 25px;
 }
 
+#vsic {
+    color: dodgerblue;
+    font-size: 30px;
+    font-weight: bold;
+    border: 2px solid dodgerblue;
+    width: 20vw;
+    position: absolute;
+    top: 5vh;
+    left: 5vw;
+    background-color: black;
+}
+
 @keyframes blink {
     0% {
         visibility: visible;
