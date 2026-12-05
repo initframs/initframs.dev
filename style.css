@@ -88,11 +88,14 @@ blink {
     font-size: 30px;
     font-weight: bold;
     border: 2px solid dodgerblue;
-    width: 20vw;
-    position: absolute;
-    top: 5vh;
-    left: 5vw;
     background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+#vsic a {
+    color: dodgerblue;
+    margin: 20px;
 }
 
 @keyframes blink {
