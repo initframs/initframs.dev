@@ -38,7 +38,26 @@ function updateMarqueeApis() {
         });
 }
 
+function updateVisitorCounter() {
+    fetch("/api/visitor-counter")
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Visitor counter API error");
+            }
+            return response.text();
+        })
+        .then(count => {
+            document.querySelectorAll("#counter-number").forEach(el => {
+                el.textContent = count;
+            });
+        })
+        .catch(error => {
+            console.error("Visitor counter error:", error);
+        });
+}
+
 updateClock();
 updateMarqueeApis();
 setInterval(updateClock, 1000);
 setInterval(updateMarqueeApis, 60000);
+updateVisitorCounter();
